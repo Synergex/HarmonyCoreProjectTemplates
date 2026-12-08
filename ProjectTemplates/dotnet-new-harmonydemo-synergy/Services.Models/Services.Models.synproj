@@ -28,6 +28,9 @@
     <PackageReference Include="Harmony.Core.EF">
       <Version>10.0.64</Version>
     </PackageReference>
+    <PackageReference Include="Harmony.Core.OData">
+      <Version>10.0.64</Version>
+    </PackageReference>
     <PackageReference Include="Microsoft.OData.Edm">
       <Version>8.4.2</Version>
     </PackageReference>
